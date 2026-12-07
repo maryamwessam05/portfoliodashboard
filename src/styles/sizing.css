@@ -1,0 +1,166 @@
+
+.topbar__title {
+  font-size: 36px;
+  line-height: 38px;
+}
+
+.crumb {
+  font-size: 10px;
+}
+
+.page-head__count {
+  font-size: 14px;
+  letter-spacing: 1.2px;
+}
+
+.page-head__sub {
+  font-size: 13px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  line-height: 14px;
+}
+
+.h2 {
+  font-size: 28px;
+  line-height: 30px;
+}
+
+.ed-head__title {
+  font-size: 44px;
+  line-height: 46px;
+}
+
+.ed-sec__head h3,
+.tpl-card__name {
+  font-size: 28px;
+  line-height: 30px;
+}
+
+.cs-card__titles h4 {
+  font-size: 24px;
+  line-height: 27px;
+}
+
+.drawer__title {
+  font-size: 34px;
+  line-height: 38px;
+}
+
+.pub__title {
+  font-size: 26px;
+  line-height: 28px;
+}
+
+.field__label {
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.pj-table th,
+.ct-table th {
+  height: 46px;
+  font-size: 10px;
+  letter-spacing: 0.8px;
+}
+
+.nav-item__badge {
+  width: 32px;
+  height: 32px;
+}
+
+.nav-item__badge .icon {
+  width: 19px !important;
+  height: 21px !important;
+}
+
+.nav-item--sub {
+  font-size: 13px;
+}
+
+.pj-actions a,
+.pj-actions button {
+  width: 34px;
+  height: 34px;
+  border-radius: 17px;
+}
+
+.pj-actions .icon {
+  width: 18px !important;
+  height: 22px !important;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+}
+
+.icon-btn .icon {
+  width: 21px !important;
+  height: 21px !important;
+}
+
+.icon-btn__dot {
+  left: 28px;
+  top: 3px;
+}
+
+.ov-stat__ic {
+  width: 50px;
+  height: 50px;
+}
+
+.ov-stat__ic .icon {
+  width: 28px !important;
+  height: 28px !important;
+}
+
+.ov-count__ic {
+  width: 54px;
+  height: 54px;
+}
+
+.ov-count__ic .icon {
+  width: 28px !important;
+  height: 28px !important;
+}
+
+.pj-star {
+  font-size: 20px;
+}
+
+.modal__icon {
+  width: 54px;
+  height: 54px;
+}
+
+.modal__icon .icon {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+.drawer__close,
+.modal__close {
+  width: 40px;
+  height: 40px;
+}
+
+.drawer__close .icon,
+.modal__close .icon {
+  width: 19px !important;
+  height: 19px !important;
+}
+
+.tpl-card__ic,
+.st-cv__ic {
+  width: 46px;
+  height: 46px;
+}
+
+.tpl-card__ic .icon,
+.st-cv__ic .icon {
+  width: 22px !important;
+  height: 22px !important;
+}
