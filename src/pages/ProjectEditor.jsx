@@ -21,7 +21,7 @@ import {
   useUpload,
 } from '../components/editor/fields'
 import { getCategories, getProject, getTools, saveProject, slugTaken } from '../lib/api'
-import { TEMPLATES, TEMPLATE_FIELD, sectionDone, templateName } from '../lib/templates'
+import { TEMPLATES, TEMPLATE_FIELD, cleanBasics, cleanTemplate, sectionDone, templateName } from '../lib/templates'
 import { cls, fmtDateTime, isVideo, slugify, timeAgo } from '../lib/util'
 import '../styles/editor.css'
 
@@ -179,9 +179,9 @@ export default function ProjectEditor() {
         status,
         is_featured: form.is_featured,
         thumbnail_url: form.thumbnail_url || null,
-        basics: { ...form.basics, year: form.basics.year ? String(form.basics.year) : null },
+        basics: cleanBasics({ ...form.basics, year: form.basics.year ? String(form.basics.year) : null }),
       }
-      if (tplField) row[tplField] = { hidden_sections: [], ...data }
+      if (tplField) row[tplField] = cleanTemplate(tplField, data)
       const pid = await saveProject({
         id,
         row,
@@ -612,9 +612,8 @@ function FieldSwitch({ f, data, folder, setData, imagesFor, replaceImages, addIm
         <div className={cls(f.divider && 'cs-divider')}>
           <SingleField
             url={data[f.key]}
-            label={data[f.labelKey]}
             folder={folder}
-            onChange={({ url, label }) => setData({ ...(url !== undefined ? { [f.key]: url } : {}), ...(label !== undefined ? { [f.labelKey]: label } : {}) })}
+            onChange={({ url }) => url !== undefined && setData({ [f.key]: url })}
           />
         </div>
       )

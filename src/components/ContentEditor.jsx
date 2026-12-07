@@ -348,7 +348,7 @@ function AudioInput({ value, folder, onChange }) {
           Remove
         </button>
       )}
-      <button type="button" className="btn btn--outline" style={{ minHeight: 32, padding: '0 14px', fontSize: 11 }} onClick={() => up.pick((url) => onChange(url), 'audio/*')}>
+      <button type="button" className="btn btn--outline" style={{ minHeight: 32, padding: '0 14px', fontSize: 14 }} onClick={() => up.pick((url) => onChange(url), 'audio/*')}>
         {up.busy ? 'Uploading…' : value ? 'Replace' : 'Upload'}
       </button>
     </div>

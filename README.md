@@ -20,7 +20,7 @@ Sign in with your admin email (the one `is_admin()` checks in Supabase).
 ```
 VITE_SUPABASE_URL=...                 # same values as portfolio-site
 VITE_SUPABASE_PUBLISHABLE_KEY=...
-VITE_LIVE_SITE_URL=http://localhost:5173   # change to the real domain once hosted
+VITE_LIVE_SITE_URL=https://www.maryamwessam.com
 ```
 
 ## What's where

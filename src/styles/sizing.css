@@ -5,7 +5,7 @@
 }
 
 .crumb {
-  font-size: 10px;
+  font-size: 13px;
 }
 
 .page-head__count {
@@ -18,8 +18,8 @@
 }
 
 .eyebrow {
-  font-size: 11px;
-  line-height: 14px;
+  font-size: 14px;
+  line-height: 20px;
 }
 
 .h2 {
@@ -54,14 +54,14 @@
 }
 
 .field__label {
-  font-size: 10px;
-  line-height: 14px;
+  font-size: 13px;
+  line-height: 18px;
 }
 
 .pj-table th,
 .ct-table th {
   height: 46px;
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: 0.8px;
 }
 
@@ -163,4 +163,65 @@
 .st-cv__ic .icon {
   width: 22px !important;
   height: 22px !important;
+}
+
+.num-dot {
+  width: 24px;
+  height: 24px;
+}
+
+.tpl-card__dots span {
+  width: 28px;
+  height: 28px;
+}
+
+.msg-tabs button span,
+.page-chips button span {
+  min-width: 22px;
+  height: 22px;
+  line-height: 22px;
+  border-radius: 11px;
+}
+
+.cat-chip,
+.status-chip {
+  height: 26px;
+  padding: 0 10px;
+}
+
+.seg button {
+  height: 32px;
+}
+
+.ov-bar {
+  grid-template-columns: 120px minmax(0, 1fr) 24px;
+}
+
+.tool-tag {
+  padding: 4px 8px;
+}
+
+.pj-tools {
+  max-width: none;
+}
+
+.pj-dd--cat {
+  width: 190px;
+}
+.pj-dd--status {
+  width: 135px;
+}
+.pj-dd--year {
+  width: 115px;
+}
+.pj-dd--sort {
+  width: 140px;
+}
+
+.pj-table th:nth-child(7) {
+  width: 95px;
+}
+
+.pj-table th:nth-child(8) {
+  width: 110px;
 }

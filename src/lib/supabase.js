@@ -11,4 +11,4 @@ export const supabase = createClient(url ?? 'http://localhost', key ?? 'missing-
 
 export const BUCKET = 'portfolio_media'
 
-export const LIVE_SITE_URL = import.meta.env.VITE_LIVE_SITE_URL || 'http://localhost:5173'
+export const LIVE_SITE_URL = import.meta.env.VITE_LIVE_SITE_URL || 'https://www.maryamwessam.com'

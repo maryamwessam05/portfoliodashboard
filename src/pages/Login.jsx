@@ -20,8 +20,8 @@ export default function Login() {
 
   return (
     <div className="login">
-      <div className="login__brand">
-        <img src={logo} alt="Maryam" width="260" height="102" />
+      <div className="login__brand" aria-hidden="true">
+        <img src={logo} alt="Maryam" />
       </div>
       <form className="login__card card" onSubmit={submit}>
         <p className="eyebrow">Dashboard</p>

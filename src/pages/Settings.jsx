@@ -114,7 +114,7 @@ export default function Settings() {
                   <button
                     type="button"
                     className="btn btn--outline"
-                    style={{ minHeight: 32, padding: '0 14px', fontSize: 11 }}
+                    style={{ minHeight: 32, padding: '0 14px', fontSize: 14 }}
                     onClick={() => up.pick((url) => set({ cv_url: `${url}?download=Maryam_Wessam_CV.pdf` }), 'application/pdf')}
                   >
                     {up.busy ? 'Uploading…' : f.cv_url ? 'Replace' : 'Upload'}
@@ -143,7 +143,7 @@ export default function Settings() {
             <h3>Site copy</h3>
             <p>The words and pictures on each page of your site. Pick a page, edit a section, then save it.</p>
           </div>
-          <a className="btn btn--outline" style={{ marginLeft: 'auto', minHeight: 34, fontSize: 11 }} href={LIVE_SITE_URL} target="_blank" rel="noreferrer">
+          <a className="btn btn--outline" style={{ marginLeft: 'auto', minHeight: 34, fontSize: 14 }} href={LIVE_SITE_URL} target="_blank" rel="noreferrer">
             View site <Icon name="external" size={13} />
           </a>
         </div>

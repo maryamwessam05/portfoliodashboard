@@ -28,7 +28,7 @@
   border: 0;
   background: none;
   outline: none;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .pj-search input::placeholder {
@@ -54,8 +54,8 @@
   border-radius: 8px;
   border: 1px solid var(--line-soft);
   background: var(--cream);
-  font-size: 10px;
-  line-height: 15px;
+  font-size: 13px;
+  line-height: 18px;
   white-space: nowrap;
 }
 
@@ -153,8 +153,8 @@
 .pj-card__meta {
   margin: 0;
   padding-top: 4px;
-  font-size: 9px;
-  line-height: 13.5px;
+  font-size: 12px;
+  line-height: 17px;
   color: rgba(248, 239, 230, 0.6);
 }
 
@@ -182,7 +182,7 @@
   text-align: left;
   font-family: var(--mono);
   font-weight: 700;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.64px;
   text-transform: uppercase;
   color: rgba(46, 24, 12, 0.65);
@@ -257,8 +257,8 @@
 .pj-row-proj small {
   display: block;
   padding-top: 2px;
-  font-size: 8px;
-  line-height: 12px;
+  font-size: 12px;
+  line-height: 17px;
   color: rgba(46, 24, 12, 0.45);
 }
 
@@ -270,8 +270,8 @@
 }
 
 .pj-plain {
-  font-size: 10px;
-  line-height: 15px;
+  font-size: 13px;
+  line-height: 18px;
   white-space: nowrap;
 }
 

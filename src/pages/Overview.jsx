@@ -204,7 +204,7 @@ export default function Overview() {
         <article className="card ov-avail">
           <div className="card__head">
             <div>
-              <p className="eyebrow" style={{ fontSize: 11, letterSpacing: '1.1px' }}>Site settings</p>
+              <p className="eyebrow" style={{ fontSize: 14, letterSpacing: '1.1px' }}>Site settings</p>
               <h3 className="ov-avail__title">Availability</h3>
             </div>
             {s && <Toggle checked={s.available_for_freelance} onChange={toggleAvailability} label="Available for freelance" />}

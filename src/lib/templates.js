@@ -219,7 +219,7 @@ export const TEMPLATES = {
       title: 'Concept',
       fields: [
         { type: 'textarea', key: 'concept_body', label: 'Body', placeholder: 'Write the section content…', rows: 5 },
-        { type: 'single', key: 'concept_image', labelKey: 'concept_image_label', divider: true },
+        { type: 'single', key: 'concept_image', divider: true },
       ],
     },
     testimonial,
@@ -468,4 +468,57 @@ export function managedImageKeys(templateKey) {
     }
   }
   return keys
+}
+
+const KEYS = {
+  ux_template: ['context_headline', 'context_body', 'context_cards', 'problem_image', 'problem_headline', 'problem_cards', 'behavior_headline', 'behavior_body', 'behavior_personas', 'behavior_takeaway', 'journey_headline', 'journey_body', 'journey_steps', 'design_palette', 'design_fonts', 'components_image', 'spacing_image', 'walkthrough_video', 'walkthrough_variant', 'hidden_sections'],
+  game_template: ['context_headline', 'context_body', 'context_cards', 'problem_image', 'problem_headline', 'problem_cards', 'behavior_headline', 'behavior_body', 'behavior_personas', 'behavior_takeaway', 'journey_headline', 'journey_body', 'journey_steps', 'design_palette', 'design_fonts', 'iconography_image', 'character_set_image', 'walkthrough_video', 'testing_body', 'testing_cards', 'outcome_body', 'game_context_body', 'game_context_tablet_image', 'game_context_phone_image', 'hud_body', 'hud_image', 'menu_breakdown_image', 'hidden_sections'],
+  branding_template: ['brief_body', 'brief_note', 'concept_body', 'palette', 'fonts', 'logo_primary_mark', 'logo_variations', 'logo_color_variations', 'logo_clear_space', 'pattern_1', 'pattern_2', 'mascot', 'illustrations', 'hidden_sections'],
+  motion_template: ['brief_body', 'brief_note', 'concept_body', 'concept_image', 'hidden_sections'],
+  research_template: ['objective_body', 'methodology_body', 'methods', 'evidence_images', 'synthesis_body', 'findings', 'implications_body', 'limits_body', 'hidden_sections'],
+  coding_template: ['concept_body', 'built_with', 'connected_body', 'connected_steps', 'dashboard_screen_image', 'website_screen_image', 'site_in_use_image', 'hidden_sections'],
+  three_d_template: ['concept_body', 'front_image', 'side_image', 'top_image', 'wireframe_image', 'material_image', 'hidden_sections'],
+}
+
+const LIST_KEYS = new Set([
+  'context_cards', 'problem_cards', 'behavior_personas', 'journey_steps', 'design_palette', 'design_fonts',
+  'testing_cards', 'palette', 'fonts', 'methods', 'evidence_images', 'findings', 'built_with', 'connected_steps',
+])
+
+const BASICS_DEFAULTS = {
+  description: null,
+  tagline: null,
+  cover_url: null,
+  cover_type: 'image',
+  client: null,
+  role: null,
+  year: null,
+  duration: null,
+  repo_url: null,
+  is_live: false,
+  live_url: null,
+}
+
+const blank = (v) => v === null || v === undefined || (typeof v === 'string' && !v.trim())
+const filledObject = (o) =>
+  o && typeof o === 'object' && Object.values(o).some((v) => (Array.isArray(v) ? v.some((x) => !blank(x)) : !blank(v)))
+
+export function cleanBasics(b = {}) {
+  const out = {}
+  for (const [k, d] of Object.entries(BASICS_DEFAULTS)) {
+    const v = b[k]
+    out[k] = k === 'is_live' ? Boolean(v) : blank(v) ? d : typeof v === 'string' ? v.trim() : v
+  }
+  return out
+}
+
+export function cleanTemplate(field, data = {}) {
+  const out = {}
+  for (const k of KEYS[field] ?? []) {
+    const v = data[k]
+    if (k === 'hidden_sections') out[k] = Array.isArray(v) ? v : []
+    else if (LIST_KEYS.has(k)) out[k] = Array.isArray(v) ? v.filter(filledObject) : []
+    else out[k] = blank(v) ? null : v
+  }
+  return out
 }

@@ -102,8 +102,8 @@ video {
 .eyebrow {
   font-family: var(--mono);
   font-weight: 700;
-  font-size: 10px;
-  line-height: 13px;
+  font-size: 13px;
+  line-height: 18px;
   letter-spacing: 1px;
   text-transform: uppercase;
   margin: 0;
@@ -112,7 +112,7 @@ video {
 .crumb {
   font-family: var(--mono);
   font-weight: 700;
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 0.72px;
   text-transform: uppercase;
   color: rgba(46, 24, 12, 0.5);
@@ -143,7 +143,7 @@ video {
   padding: 40px 0;
   text-align: center;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 14px;
   color: var(--muted);
 }
 
@@ -154,7 +154,7 @@ video {
   background: rgba(248, 21, 0, 0.08);
   border: 1px solid rgba(248, 21, 0, 0.4);
   color: var(--red);
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .toast {

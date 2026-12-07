@@ -195,13 +195,12 @@ export function SlotsField({ items, data, folder, onChange }) {
   )
 }
 
-export function SingleField({ url, label, folder, onChange }) {
+export function SingleField({ url, folder, onChange }) {
   return (
     <div className="img-grid">
       <div className="img-card">
         <UploadBox url={url} folder={folder} onChange={(u) => onChange({ url: u || null })} />
-        <input className="input input--sm" placeholder="Image label" value={label ?? ''} onChange={(e) => onChange({ label: e.target.value })} />
-        <Reorder />
+        <p className="img-card__name">Concept frame</p>
       </div>
     </div>
   )
